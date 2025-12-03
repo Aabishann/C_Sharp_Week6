@@ -1,0 +1,14 @@
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\bin\Debug\net9.0\Week6.exe
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\bin\Debug\net9.0\Week6.deps.json
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\bin\Debug\net9.0\Week6.runtimeconfig.json
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\bin\Debug\net9.0\Week6.dll
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\bin\Debug\net9.0\Week6.pdb
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\Week6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\Week6.AssemblyInfoInputs.cache
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\Week6.AssemblyInfo.cs
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\Week6.csproj.CoreCompileInputs.cache
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\Week6.dll
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\refint\Week6.dll
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\Week6.pdb
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\Week6.genruntimeconfig.cache
+C:\Users\aabis\OneDrive\Desktop\C#\Workshop\W6\week6\obj\Debug\net9.0\ref\Week6.dll
